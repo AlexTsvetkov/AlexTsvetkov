@@ -65,6 +65,12 @@ I write about SAP Commerce, cloud-native architecture, and software engineering 
 
 ---
 
+### 🏆 GitHub Achievements
+
+[![Achievements](https://github-profile-trophy.vercel.app/?username=AlexTsvetkov&theme=flat&no-frame=true&no-bg=true&margin-w=4&column=6)](https://github.com/AlexTsvetkov?tab=achievements)
+
+---
+
 ### 📊 GitHub Stats
 
 <p>
