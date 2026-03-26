@@ -1,5 +1,7 @@
 # Hi, I'm Aliaksandr Tsviatkou 👋
 
+![Profile Views](https://komarev.com/ghpvc/?username=AlexTsvetkov&color=0070F2&style=flat-square&label=Profile+Views)
+
 ## Solution Architect & Engineering Leader
 
 I design, build, and evolve enterprise and cloud-native systems. With **20+ years** of software engineering experience, I specialize in **SAP ecosystems**, **microservices architecture**, and **team leadership**.
@@ -81,4 +83,10 @@ I write about SAP Commerce, cloud-native architecture, and software engineering 
 
 ---
 
-*"Passionate about architectural governance, team mentorship, and driving engineering excellence through deliberate technical decision-making."*
+> *"Passionate about architectural governance, team mentorship, and driving engineering excellence through deliberate technical decision-making."*
+
+---
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexTsvetkov&hide_border=true" alt="GitHub Streak" />
+</p>
